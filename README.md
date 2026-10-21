@@ -35,4 +35,4 @@ A Python-based news application that fetches recent news articles using the [New
    ```
 
 ## Note
-You need your own NewsAPI API key to use this application. Never share or commit your `.env` file.
+You need your own NewsAPI API key to use this application.
