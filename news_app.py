@@ -55,40 +55,13 @@ params = {
 }
 
 while True:
-
-    print("What news do you want to see?")
-    print(f"1. Sports")
-    print(f"2. Business")
-    print(f"3. Technology")
-    print(f"4. Artificial intelligence")
-    print(f"5. Science")
-    print(f"6. Exit")
-    x = input("Enter your choice as the option number(1, 2, 3, 4, 5, 6): ")
-
-    match x.lower():
-        case "1":
-            params["q"] = "sports"  
-            data = request_data()
-            display_details(data)
-        case "2":
-            params["q"] = "business"  
-            data = request_data()
-            display_details(data)        
-        case "3":
-            params["q"] = "technology"  
-            data = request_data()
-            display_details(data)
-        case "4":
-            params["q"] = "artificial intelligence"  
-            data = request_data()
-            display_details(data)    
-        case "5":
-            params["q"] = "science"  
-            data = request_data()
-            display_details(data)  
-        case "6":
-            print("Exiting Program!")
-            break
-        case _:
-            print("Invalid input, please try again!")
-
+    user_input = input("What news do you want to see?(Enter a topic or exit to to exit the program): ")
+    if user_input.strip().lower() == "exit":
+        print("Exiting program Goodbye...")
+        break
+    if user_input.strip():
+        params["q"] = user_input.strip()
+        data = request_data()
+        display_details(data)
+    else:
+        print("Empty input detected!")
