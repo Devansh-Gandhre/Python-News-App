@@ -52,4 +52,4 @@ Enter a topic or keyword when prompted to search for news.
 
 ## Note
 
-You need your own NewsAPI API key to use this application. Keep your `.env` file private and do not commit it to GitHub.
+You need your own NewsAPI API key to use this application.
