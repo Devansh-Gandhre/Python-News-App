@@ -1,0 +1,9 @@
+# Python virtual environments (local folders)
+venv/
+.venv/
+
+# Python compiled bytecode cache
+__pycache__/
+
+# Sensitive environment variables and configuration secrets
+.env
